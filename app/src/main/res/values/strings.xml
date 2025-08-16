@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tutorial 03 Android Layouts</string>
+    <string name="login_label">LOGIN</string>
+</resources>
